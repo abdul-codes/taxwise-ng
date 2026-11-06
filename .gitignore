@@ -1,0 +1,15 @@
+.env
+.venv/
+data/sources/
+models/
+node_modules/
+web/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.vercel/
+*.tsbuildinfo
