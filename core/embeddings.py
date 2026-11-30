@@ -25,6 +25,10 @@ class Embedder:
     def embed_query(self, text: str) -> list[float]:
         return self._run([QUERY_PREFIX + text])[0]
 
+    def count_tokens(self, text: str) -> int:
+        """Length the model sees, special tokens included. Capped at 512, its truncation limit."""
+        return len(self._model.model.tokenizer.encode(text).ids)
+
     def _run(self, texts: list[str]) -> list[list[float]]:
         return [vector.tolist() for vector in self._model.embed(texts)]
 

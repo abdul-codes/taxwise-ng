@@ -474,7 +474,7 @@ The brief asks to see the folder structure, schema and migration first. Those ar
 2. Add `core/config.py`, `core/db/engine.py`, `core/db/models.py`, and Alembic with `0001_initial`.
 3. Create a Neon project and run the migration through `DIRECT_DATABASE_URL`. Choose the Vercel function region to match Neon's.
 4. Build the smallest spike app with `/api/health`, `/api/spike/embed` and `/api/spike/stream`, plus a stub Vite page.
-5. Deploy with this `vercel.json`, expected to need adjustment:
+5. Deploy with this `vercel.json`, expected to need adjustment. **Result:** this version failed G5, and the project now uses Vercel Services. See `docs/spike-results.md` and the current `vercel.json`.
 
 ```json
 {
@@ -631,7 +631,7 @@ A citation survives only if all of these are true:
 1. Its act resolves to a document, using a name and short-name alias map.
 2. Its section resolves after normalising, so `Section 30(2)(a)` matches `30`.
 3. Its normalised quote is a substring of a **retrieved** chunk of that document and section.
-4. The quote has at least 5 words, which stops trivial matches.
+4. The quote has at least 5 words, which stops trivial matches. A quote that holds a figure needs only 3 (added 2026-11-12: the Fourth Schedule's band lines, such as "Next N2,200,000 at 15%", are 3 to 4 words).
 
 `core/text.py::normalise` applies Unicode NFKC, unifies quotes and dashes, collapses whitespace and casefolds. Your brief specifies whitespace normalisation. The rest absorb the typographic differences an LLM introduces.
 

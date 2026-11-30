@@ -1,15 +1,29 @@
 {
-  "buildCommand": "sh scripts/fetch_model.sh && npm --prefix web ci && npm --prefix web run build",
-  "outputDirectory": "web/dist",
-  "functions": {
-    "api/index.py": {
-      "maxDuration": 60,
-      "includeFiles": "{core/**,tax_rules/**,models/**}",
-      "excludeFiles": "{web/**,ingest/**,evals/**,data/**,tests/**,migrations/**}"
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["cle1"],
+  "services": {
+    "web": {
+      "root": "web/",
+      "framework": "vite",
+      "outputDirectory": "dist",
+      "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+    },
+    "api": {
+      "root": ".",
+      "framework": "fastapi",
+      "entrypoint": "api.index:app",
+      "buildCommand": "sh scripts/fetch_model.sh",
+      "functions": {
+        "api/index.py": {
+          "maxDuration": 60,
+          "includeFiles": "{core/**,tax_rules/**,models/**}",
+          "excludeFiles": "{web/**,ingest/**,evals/**,data/**,tests/**,migrations/**}"
+        }
+      }
     }
   },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index" },
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    { "source": "/api/(.*)", "destination": { "service": "api" } },
+    { "source": "/(.*)", "destination": { "service": "web" } }
   ]
 }

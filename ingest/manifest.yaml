@@ -1,0 +1,35 @@
+# One entry per source document. Every `file` is a placeholder until the PDFs are supplied:
+# replace the TODO values, then drop the PDFs into data/sources/.
+# `kind: act` uses the numbered-section parser; `kind: guidance` uses the heading chunker.
+documents:
+  - file: nigeria-tax-act-2025.pdf
+    act_name: Nigeria Tax Act 2025
+    short_name: nta-2025
+    year: 2025
+    effective_date: 2026-01-01
+    source_version: "Official Gazette No. 117, Vol. 112, 26 June 2025 (Act No. 7)"
+    kind: act
+
+  - file: TODO-nigeria-tax-administration-act-2025.pdf  # TODO: real filename
+    act_name: Nigeria Tax Administration Act 2025
+    short_name: ntaa-2025
+    year: 2025
+    effective_date: 2026-01-01
+    source_version: TODO
+    kind: act
+
+  - file: TODO-nigeria-revenue-service-establishment-act-2025.pdf  # TODO: real filename
+    act_name: Nigeria Revenue Service (Establishment) Act 2025
+    short_name: nrsea-2025
+    year: 2025
+    effective_date: 2025-06-26
+    source_version: TODO
+    kind: act
+
+  - file: TODO-joint-revenue-board-establishment-act-2025.pdf  # TODO: real filename
+    act_name: Joint Revenue Board (Establishment) Act 2025
+    short_name: jrbea-2025
+    year: 2025
+    effective_date: 2025-06-26
+    source_version: TODO
+    kind: act

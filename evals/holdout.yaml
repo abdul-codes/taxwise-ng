@@ -1,0 +1,64 @@
+# Held-out questions: written after search tuning began and never used to tune it, so their
+# hit@8 shows whether a change generalises. Expected sections were read from the Gazette text.
+# Do not tune against these. When a change is accepted, move them into questions.yaml and
+# write a fresh held-out set.
+
+- id: holdout-car-sale-01
+  question: I sold my personal car for more than I paid. Is the profit taxed?
+  expected: [{ act: nta-2025, sections: ["53"] }]
+  topic: individuals
+
+- id: holdout-chattels-01
+  question: I sold some old furniture and a TV. Do I owe capital gains tax?
+  expected: [{ act: nta-2025, sections: ["52"] }]
+  topic: individuals
+
+- id: holdout-life-insurance-01
+  question: Is the money from cashing in my life insurance policy taxable?
+  expected: [{ act: nta-2025, sections: ["48"] }]
+  topic: individuals
+
+- id: holdout-partnership-01
+  question: How are profits from a partnership I'm in taxed?
+  expected: [{ act: nta-2025, sections: ["15"] }]
+  topic: freelancers
+
+- id: holdout-baby-products-01
+  question: Is VAT charged on baby products like diapers?
+  expected: [{ act: nta-2025, sections: ["186"] }]
+  topic: vat
+
+- id: holdout-sanitary-01
+  question: Do I pay VAT on sanitary pads made in Nigeria?
+  expected: [{ act: nta-2025, sections: ["186"] }]
+  topic: vat
+
+- id: holdout-vat-timing-01
+  question: When do I have to account for VAT on a sale, at invoice or at payment?
+  expected: [{ act: nta-2025, sections: ["147"] }]
+  topic: vat
+
+- id: holdout-lease-stamp-01
+  question: Do I need to pay stamp duty on a tenancy agreement?
+  expected: [{ act: nta-2025, sections: ["135"] }]
+  topic: vat
+
+- id: holdout-rnd-01
+  question: Can my company claim a deduction for research and development spending?
+  expected: [{ act: nta-2025, sections: ["165"] }]
+  topic: small-companies
+
+- id: holdout-foreign-dividend-01
+  question: I live abroad and get dividends from a Nigerian company. Is there more tax to pay?
+  expected: [{ act: nta-2025, sections: ["19"] }]
+  topic: individuals
+
+- id: holdout-airline-01
+  question: How is a foreign airline that flies into Lagos taxed?
+  expected: [{ act: nta-2025, sections: ["18"] }]
+  topic: small-companies
+
+- id: holdout-tax-return-01
+  question: When do I file my personal income tax return?
+  expected: [{ act: ntaa-2025, sections: ["13"] }]
+  topic: filing

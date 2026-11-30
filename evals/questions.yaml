@@ -1,0 +1,157 @@
+# Retrieval and citation evals. Each expected section was found by reading the Act text,
+# never taken from a model answer. A question passes hit@8 when any expected section is in
+# the retrieved set.
+#
+# nta-2025 sections were checked against the Official Gazette copy (No. 117, 26 June 2025).
+# ntaa-2025 sections were checked against the local test copy only: re-check them when the
+# official Gazette copy is ingested.
+
+- id: rent-relief-01
+  question: I rent my flat in Lagos. Can I deduct my rent?
+  expected: [{ act: nta-2025, sections: ["30"] }]
+  topic: individuals
+
+- id: income-bands-01
+  question: How much income tax will I pay if I earn 5 million naira a year?
+  expected: [{ act: nta-2025, sections: ["Fourth Schedule", "58"] }]
+  topic: individuals
+
+- id: income-bands-02
+  question: What are the personal income tax rates now?
+  expected: [{ act: nta-2025, sections: ["Fourth Schedule", "58"] }]
+  topic: individuals
+
+- id: minimum-wage-01
+  question: I earn the minimum wage. Do I still pay income tax?
+  expected: [{ act: nta-2025, sections: ["58", "163"] }]
+  topic: individuals
+
+- id: pension-01
+  question: Are my pension contributions tax deductible?
+  expected: [{ act: nta-2025, sections: ["30"] }]
+  topic: individuals
+
+- id: nhf-01
+  question: Can I deduct my National Housing Fund contributions from my income?
+  expected: [{ act: nta-2025, sections: ["30"] }]
+  topic: individuals
+
+- id: gratuity-01
+  question: Is the gratuity I got when I retired taxable?
+  expected: [{ act: nta-2025, sections: ["163"] }]
+  topic: individuals
+
+- id: foreign-job-01
+  question: I live in Nigeria but work remotely for a company abroad. Is that salary taxed here?
+  expected: [{ act: nta-2025, sections: ["12", "13"] }]
+  topic: individuals
+
+- id: crypto-01
+  question: Do I pay tax on profits from selling crypto?
+  expected: [{ act: nta-2025, sections: ["4", "34"] }]
+  topic: individuals
+
+- id: house-sale-01
+  question: I sold the house I live in. Do I pay tax on the gain?
+  expected: [{ act: nta-2025, sections: ["51"] }]
+  topic: individuals
+
+- id: gift-01
+  question: My uncle gave me a car as a gift. Is that taxed?
+  expected: [{ act: nta-2025, sections: ["54"] }]
+  topic: individuals
+
+- id: job-loss-01
+  question: I got a payout after I lost my job. Is it taxed?
+  expected: [{ act: nta-2025, sections: ["50"] }]
+  topic: individuals
+
+- id: freelancer-01
+  question: I'm a freelancer and I don't keep proper records. How will my tax be worked out?
+  expected: [{ act: nta-2025, sections: ["29"] }]
+  topic: freelancers
+
+- id: freelancer-02
+  question: As a self-employed designer, which business expenses can I deduct?
+  expected: [{ act: nta-2025, sections: ["20"] }]
+  topic: freelancers
+
+- id: small-company-01
+  question: What counts as a small company for tax?
+  expected: [{ act: nta-2025, sections: ["202", "56"] }]
+  topic: small-companies
+
+- id: small-company-02
+  question: My company's turnover is 30 million naira a year. Does it pay company income tax?
+  expected: [{ act: nta-2025, sections: ["56", "202"] }]
+  topic: small-companies
+
+- id: company-rate-01
+  question: What is the company income tax rate?
+  expected: [{ act: nta-2025, sections: ["56"] }]
+  topic: small-companies
+
+- id: development-levy-01
+  question: What is the development levy and who has to pay it?
+  expected: [{ act: nta-2025, sections: ["59"] }]
+  topic: small-companies
+
+- id: minimum-etr-01
+  question: Is there a minimum tax rate for big multinational companies?
+  expected: [{ act: nta-2025, sections: ["57"] }]
+  topic: small-companies
+
+- id: vat-rate-01
+  question: What is the VAT rate in Nigeria?
+  expected: [{ act: nta-2025, sections: ["148"] }]
+  topic: vat
+
+- id: vat-food-01
+  question: Is food exempt from VAT?
+  expected: [{ act: nta-2025, sections: ["187"] }]
+  topic: vat
+
+- id: vat-medicine-01
+  question: Do pharmacies charge VAT on medicines?
+  expected: [{ act: nta-2025, sections: ["187"] }]
+  topic: vat
+
+- id: vat-invoice-01
+  question: What details must I put on a VAT invoice?
+  expected: [{ act: nta-2025, sections: ["153"] }]
+  topic: vat
+
+- id: vat-input-01
+  question: How do I get back the VAT I paid on things I bought for my business?
+  expected: [{ act: nta-2025, sections: ["156"] }]
+  topic: vat
+
+- id: stamp-duty-01
+  question: Is there stamp duty on a bank transfer of 5,000 naira?
+  expected: [{ act: nta-2025, sections: ["185"] }]
+  topic: vat
+
+- id: paye-filing-01
+  question: When must my employer file PAYE returns?
+  expected: [{ act: ntaa-2025, sections: ["14"] }]
+  topic: filing
+
+- id: tin-01
+  question: How do I get a tax identification number?
+  expected: [{ act: ntaa-2025, sections: ["7"] }]
+  topic: registration
+
+- id: register-penalty-01
+  question: What is the penalty for not registering for tax?
+  expected: [{ act: ntaa-2025, sections: ["100"] }]
+  topic: penalties
+
+- id: late-payment-01
+  question: What happens if I pay my tax late?
+  expected: [{ act: ntaa-2025, sections: ["65", "129"] }]
+  topic: penalties
+
+- id: distrain-01
+  question: Can the tax office seize my goods if I don't pay?
+  expected: [{ act: ntaa-2025, sections: ["61"] }]
+  topic: penalties

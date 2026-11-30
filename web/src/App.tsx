@@ -1,26 +1,35 @@
-import { useEffect, useState } from "react";
+import { QueryClientProvider } from "@tanstack/react-query";
+import { Route, Routes } from "react-router-dom";
+import Layout from "@/components/Layout";
+import AboutPage from "@/pages/AboutPage";
+import AskPage from "@/pages/AskPage";
+import CalculatorPage from "@/pages/CalculatorPage";
+import NotFoundPage from "@/pages/NotFoundPage";
+import SectionDetailPage from "@/pages/SectionDetailPage";
+import SourcesPage from "@/pages/SourcesPage";
+import { makeQueryClient } from "@/lib/queryClient";
 
-type Status = "loading" | "ok" | "error";
-
-const API_URL = import.meta.env.VITE_API_URL ?? "/api";
+const queryClient = makeQueryClient();
 
 export default function App() {
-  const [status, setStatus] = useState<Status>("loading");
-
-  useEffect(() => {
-    const controller = new AbortController();
-    fetch(`${API_URL}/health`, { signal: controller.signal })
-      .then((res) => setStatus(res.ok ? "ok" : "error"))
-      .catch((err: unknown) => {
-        if (!(err instanceof DOMException && err.name === "AbortError")) setStatus("error");
-      });
-    return () => controller.abort();
-  }, []);
-
   return (
-    <main>
-      <h1>TaxWise NG</h1>
-      <p>API status: {status}</p>
-    </main>
+    <QueryClientProvider client={queryClient}>
+      <AppRoutes />
+    </QueryClientProvider>
+  );
+}
+
+export function AppRoutes() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<AskPage />} />
+        <Route path="calculator" element={<CalculatorPage />} />
+        <Route path="sources" element={<SourcesPage />} />
+        <Route path="sources/:sectionKey" element={<SectionDetailPage />} />
+        <Route path="about" element={<AboutPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
   );
 }

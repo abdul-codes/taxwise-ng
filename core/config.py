@@ -23,7 +23,7 @@ class Settings(BaseSettings):
     database_url: str
     # Migrations and ingest only; the API itself never needs it.
     direct_database_url: str | None = None
-    # Not used until Phase 2, so not required yet.
+    # Needed only by /api/ask, which answers 503 while either is empty.
     deepseek_api_key: str = ""
     deepseek_model: str = "deepseek-flash"
     ip_hash_salt: str = ""
