@@ -1,22 +1,24 @@
 # Eval results
 
-- **hit@8:** 83% (10/12), target 85%
-- **Citation validity:** not measured (run with --answers)
+- **hit@8:** 86% (12/14), target 85%
+- **Citation validity:** 97%, target 90%
 
 | id | topic | expected | rank | citations | confidence |
 | --- | --- | --- | --- | --- | --- |
-| holdout-car-sale-01 | individuals | nta-2025 53 | miss |  |  |
-| holdout-chattels-01 | individuals | nta-2025 52 | miss |  |  |
-| holdout-life-insurance-01 | individuals | nta-2025 48 | 5 |  |  |
-| holdout-partnership-01 | freelancers | nta-2025 15 | 1 |  |  |
-| holdout-baby-products-01 | vat | nta-2025 186 | 3 |  |  |
-| holdout-sanitary-01 | vat | nta-2025 186 | 2 |  |  |
-| holdout-vat-timing-01 | vat | nta-2025 147 | 8 |  |  |
-| holdout-lease-stamp-01 | vat | nta-2025 135 | 8 |  |  |
-| holdout-rnd-01 | small-companies | nta-2025 165 | 1 |  |  |
-| holdout-foreign-dividend-01 | individuals | nta-2025 19 | 2 |  |  |
-| holdout-airline-01 | small-companies | nta-2025 18 | 2 |  |  |
-| holdout-tax-return-01 | filing | ntaa-2025 13 | 2 |  |  |
+| holdout-car-sale-01 | individuals | nta-2025 53 | miss | 1/1 | low |
+| holdout-chattels-01 | individuals | nta-2025 52 | miss | 2/2 | low |
+| holdout-life-insurance-01 | individuals | nta-2025 48 | 5 | 3/3 | medium |
+| holdout-partnership-01 | freelancers | nta-2025 15 | 1 | 4/4 | high |
+| holdout-baby-products-01 | vat | nta-2025 186 | 3 | 2/3 | medium |
+| holdout-sanitary-01 | vat | nta-2025 186 | 2 | 1/1 | high |
+| holdout-vat-timing-01 | vat | nta-2025 147 | 7 | 1/1 | high |
+| holdout-lease-stamp-01 | vat | nta-2025 135 | 8 | 3/3 | high |
+| holdout-rnd-01 | small-companies | nta-2025 165 | 1 | 5/5 | high |
+| holdout-foreign-dividend-01 | individuals | nta-2025 19 | 2 | 3/3 | high |
+| holdout-airline-01 | small-companies | nta-2025 18 | 2 | 3/3 | high |
+| holdout-tax-return-01 | filing | ntaa-2025 13 | 1 | 2/2 | medium |
+| holdout-firs-01 | revenue-bodies | nrsea-2025 40, nrsea-2025 41 | 6 | 3/3 | medium |
+| holdout-nrs-head-01 | revenue-bodies | nrsea-2025 16, nrsea-2025 7 | 4 | 2/2 | high |
 
 ## Misses
 

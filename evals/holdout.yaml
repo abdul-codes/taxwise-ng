@@ -62,3 +62,13 @@
   question: When do I file my personal income tax return?
   expected: [{ act: ntaa-2025, sections: ["13"] }]
   topic: filing
+
+- id: holdout-firs-01
+  question: What happened to FIRS? Is it still the federal tax collector?
+  expected: [{ act: nrsea-2025, sections: ["40", "41"] }]
+  topic: revenue-bodies
+
+- id: holdout-nrs-head-01
+  question: Who appoints the head of the Nigeria Revenue Service?
+  expected: [{ act: nrsea-2025, sections: ["16", "7"] }]
+  topic: revenue-bodies

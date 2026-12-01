@@ -22,7 +22,7 @@ def test_shipped_manifest_lists_the_four_acts() -> None:
         "jrbea-2025": "2025-06-26",
     }
     supplied = {e.short_name for e in entries if not e.file.startswith("TODO")}
-    assert supplied == {"nta-2025"}
+    assert supplied == {"nta-2025", "ntaa-2025", "nrsea-2025"}
     assert all(e.has_placeholder_version == (e.short_name not in supplied) for e in entries)
 
 

@@ -3,7 +3,13 @@ import pytest
 from core.text import normalise
 from ingest.arrangement import parse_arrangement, split_regions
 from ingest.chunk import Chunk, Limits
-from ingest.clean import Line, clean_pages, rejoin_kerned_caps, strip_repeated_lines
+from ingest.clean import (
+    Line,
+    clean_pages,
+    header_pattern,
+    rejoin_kerned_caps,
+    strip_repeated_lines,
+)
 from ingest.extract import Page
 from ingest.pipeline import DocumentResult, process_pages
 from ingest.structure import detect_structure, split_guidance
@@ -372,3 +378,15 @@ def test_schedule_title_found_after_a_block_of_section_references() -> None:
     schedule = structure.units[-1]
     assert schedule.key == "sch1"
     assert schedule.title == "Capital allowance"
+
+
+@pytest.mark.parametrize(
+    "header",
+    [
+        "A  234         2025 No. 4 Nigeria Revenue Service (Establishment) Act, 2025",
+        "2025  No. 4         A  235Nigeria Revenue Service (Establishment) Act, 2025",
+    ],
+)
+def test_header_with_brackets_in_the_act_name_is_stripped(header: str) -> None:
+    pattern = header_pattern("Nigeria Revenue Service (Establishment) Act 2025", 2025)
+    assert pattern.match(header)

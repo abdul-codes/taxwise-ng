@@ -3,8 +3,8 @@
 # the retrieved set.
 #
 # nta-2025 sections were checked against the Official Gazette copy (No. 117, 26 June 2025).
-# ntaa-2025 sections were checked against the local test copy only: re-check them when the
-# official Gazette copy is ingested.
+# ntaa-2025 sections were checked against the final copy dated 25 June 2025 (not the Gazette
+# print); re-check them if a Gazette copy replaces it.
 
 - id: rent-relief-01
   question: I rent my flat in Lagos. Can I deduct my rent?

@@ -38,3 +38,12 @@ Citations with a figure now need 3 words instead of 5, so band lines such as
 Known misses: "How much income tax will I pay if I earn 5 million naira?" does not retrieve
 the Fourth Schedule, "Do pharmacies charge VAT on medicines?" misses section 187, and the
 held-out car-sale and furniture-sale questions miss sections 53 and 52.
+
+## Sources update, 2026-11-30
+
+Loaded the Nigeria Tax Administration Act (final copy dated 25 June 2025, not the Gazette
+print) in place of the test copy, and the Nigeria Revenue Service (Establishment) Act
+(Gazette). Added two revenue-body questions to the held-out set, giving 14. Results:
+tuning set hit@8 93% (28/30), citation validity 95%; held-out hit@8 86% (12/14), citation
+validity 97%. The Joint Revenue Board Act is not loaded: the only copy found is a scan whose
+OCR text is too error-prone to quote.

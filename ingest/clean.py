@@ -31,7 +31,8 @@ def header_pattern(act_name: str, year: int, extra: list[str] | None = None) -> 
     pypdf sometimes glues the page label to the year ("A  2612025") or splits the line.
     """
     words = re.findall(r"[A-Za-z]+", act_name)
-    name = r"\s*".join(re.escape(word) for word in words)
+    # Brackets in a name, as in "(Establishment)", are matched loosely like the spaces.
+    name = r"[\s()]*".join(re.escape(word) for word in words)
     parts = [
         rf"{name}\s*,?",
         rf"{year}\s*No\s*\.\s*\d+",

@@ -10,22 +10,25 @@ documents:
     source_version: "Official Gazette No. 117, Vol. 112, 26 June 2025 (Act No. 7)"
     kind: act
 
-  - file: TODO-nigeria-tax-administration-act-2025.pdf  # TODO: real filename
+  - file: nigeria-tax-administration-act-2025.pdf
     act_name: Nigeria Tax Administration Act 2025
     short_name: ntaa-2025
     year: 2025
     effective_date: 2026-01-01
-    source_version: TODO
+    # Not the Gazette print: replace with the Gazette copy when one with selectable text is found.
+    source_version: "Final copy dated 25 June 2025 (not the Gazette print)"
     kind: act
 
-  - file: TODO-nigeria-revenue-service-establishment-act-2025.pdf  # TODO: real filename
+  - file: nigeria-revenue-service-establishment-act-2025.pdf
     act_name: Nigeria Revenue Service (Establishment) Act 2025
     short_name: nrsea-2025
     year: 2025
     effective_date: 2025-06-26
-    source_version: TODO
+    source_version: "Official Gazette No. 117, Vol. 112, 26 June 2025 (Act No. 4)"
     kind: act
 
+  # The only copy found so far is a scan with OCR errors ("aly other law any be served"),
+  # which would be quoted word for word. Needs a copy with clean, selectable text.
   - file: TODO-joint-revenue-board-establishment-act-2025.pdf  # TODO: real filename
     act_name: Joint Revenue Board (Establishment) Act 2025
     short_name: jrbea-2025
