@@ -16,3 +16,4 @@ htmlcov/
 .vercel
 .env*
 !.env.example
+.local-logs/
